@@ -1,0 +1,14 @@
+C:\Learn C#\4. Practice Prompts\Lecture 112 Guided Examples for Writing LINQ Queries in C#\GuidedLinqQueriesLab\bin\Debug\net10.0\GuidedLinqQueriesLab.exe
+C:\Learn C#\4. Practice Prompts\Lecture 112 Guided Examples for Writing LINQ Queries in C#\GuidedLinqQueriesLab\bin\Debug\net10.0\GuidedLinqQueriesLab.deps.json
+C:\Learn C#\4. Practice Prompts\Lecture 112 Guided Examples for Writing LINQ Queries in C#\GuidedLinqQueriesLab\bin\Debug\net10.0\GuidedLinqQueriesLab.runtimeconfig.json
+C:\Learn C#\4. Practice Prompts\Lecture 112 Guided Examples for Writing LINQ Queries in C#\GuidedLinqQueriesLab\bin\Debug\net10.0\GuidedLinqQueriesLab.dll
+C:\Learn C#\4. Practice Prompts\Lecture 112 Guided Examples for Writing LINQ Queries in C#\GuidedLinqQueriesLab\bin\Debug\net10.0\GuidedLinqQueriesLab.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 112 Guided Examples for Writing LINQ Queries in C#\GuidedLinqQueriesLab\obj\Debug\net10.0\GuidedLinqQueriesLab.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\4. Practice Prompts\Lecture 112 Guided Examples for Writing LINQ Queries in C#\GuidedLinqQueriesLab\obj\Debug\net10.0\GuidedLinqQueriesLab.AssemblyInfoInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 112 Guided Examples for Writing LINQ Queries in C#\GuidedLinqQueriesLab\obj\Debug\net10.0\GuidedLinqQueriesLab.AssemblyInfo.cs
+C:\Learn C#\4. Practice Prompts\Lecture 112 Guided Examples for Writing LINQ Queries in C#\GuidedLinqQueriesLab\obj\Debug\net10.0\GuidedLinqQueriesLab.csproj.CoreCompileInputs.cache
+C:\Learn C#\4. Practice Prompts\Lecture 112 Guided Examples for Writing LINQ Queries in C#\GuidedLinqQueriesLab\obj\Debug\net10.0\GuidedLinqQueriesLab.dll
+C:\Learn C#\4. Practice Prompts\Lecture 112 Guided Examples for Writing LINQ Queries in C#\GuidedLinqQueriesLab\obj\Debug\net10.0\refint\GuidedLinqQueriesLab.dll
+C:\Learn C#\4. Practice Prompts\Lecture 112 Guided Examples for Writing LINQ Queries in C#\GuidedLinqQueriesLab\obj\Debug\net10.0\GuidedLinqQueriesLab.pdb
+C:\Learn C#\4. Practice Prompts\Lecture 112 Guided Examples for Writing LINQ Queries in C#\GuidedLinqQueriesLab\obj\Debug\net10.0\GuidedLinqQueriesLab.genruntimeconfig.cache
+C:\Learn C#\4. Practice Prompts\Lecture 112 Guided Examples for Writing LINQ Queries in C#\GuidedLinqQueriesLab\obj\Debug\net10.0\ref\GuidedLinqQueriesLab.dll
